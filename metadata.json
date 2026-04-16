@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Agent Platform",
+  "description": "A production-grade, multi-user, tool-augmented stateful agent system with persistent workspace and human-in-the-loop approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Agent", "Multi-user", "Tool Integration", "Workspace"]
+}
